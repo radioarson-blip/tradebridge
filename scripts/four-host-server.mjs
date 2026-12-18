@@ -212,7 +212,12 @@ export function createServer({ root, savePath = null, initial = null, fallbackSa
     try { return JSON.parse(body); } catch { throw fail('提交内容不是有效JSON'); }
   };
   async function models() {
-    const response = await fetch('http://127.0.0.1:11434/api/tags', { signal: AbortSignal.timeout(3000) });
+    let response;
+    try {
+      response = await fetch('http://127.0.0.1:11434/api/tags', { signal: AbortSignal.timeout(3000) });
+    } catch {
+      throw fail('本地模型服务未就绪', 503);
+    }
     if (!response.ok) throw fail('本地模型服务未就绪', 503);
     const data = await response.json();
     return (data.models || []).filter(m => !m.remote_host && !m.remote_model && !/cloud/i.test(m.name)).map(m => m.name);
@@ -283,7 +288,7 @@ export function createServer({ root, savePath = null, initial = null, fallbackSa
       }
       return { group: payload.group, provider: 'ollama', model: payload.model, extracted: rows };
     } catch (error) {
-      if (payload.strict) throw error;
+      if (payload.strict) throw error?.status ? error : fail(error?.message || '本地模型服务未就绪', 503);
       return fallback(error?.message || '请求超时或服务不可达');
     }
   }
