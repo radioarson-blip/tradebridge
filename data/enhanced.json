@@ -1,0 +1,505 @@
+{
+  "schemaVersion": 1,
+  "id": "enhanced",
+  "name": "东非内陆 8 票集拼批次",
+  "source": "simulated",
+  "currency": "USD",
+  "businessClock": "2026-10-10T09:00:00+08:00",
+  "originOperationHours": 48,
+  "commercial": {
+    "salesCents": 3500000,
+    "minimumContributionCents": 500000,
+    "additionalAuthorityCents": 100000,
+    "source": "simulated",
+    "evidenceId": "E-M01"
+  },
+  "historical": {
+    "seller": "中原食品工业示范有限公司",
+    "buyer": "DEMO HARBOR TRADING LTD.",
+    "shipper": "DEMO HARBOR TRADING LTD.",
+    "loading_port": "QINGDAO",
+    "discharge_port": "DJIBOUTI",
+    "delivery_place": "MODJO DRY PORT",
+    "goods_value": 27360,
+    "packaging_deposit": 300,
+    "contract_total": 27660,
+    "loaded_date": "2026-10-24",
+    "shipped_on_board_date": "2026-10-28",
+    "container_number": "DEMO1509489",
+    "source": "historical",
+    "evidenceId": "M04"
+  },
+  "orders": [
+    {
+      "id": "E01",
+      "goods": "食品急件",
+      "count": 6,
+      "customerId": "E-KH01",
+      "netG": 7020000,
+      "grossG": 7200000,
+      "volumeL": 10800,
+      "readyAt": "2026-10-10T09:00:00+08:00",
+      "deadlineAt": "2026-11-14T09:00:00+03:00",
+      "origin": "QINGDAO",
+      "destination": "MODJO",
+      "allowMix": true,
+      "compatibility": "food-sealed",
+      "source": "simulated",
+      "sourceNote": "增强任务新增模拟托盘化货物",
+      "evidenceId": "E-M01",
+      "packaging": {
+        "lengthMm": 1200,
+        "widthMm": 1000,
+        "heightMm": 1500,
+        "unitGrossG": 1200000,
+        "maxLayers": 1,
+        "topLoadG": 0,
+        "profile": "pallet1200x1000",
+        "evidenceId": "E-M02",
+        "source": "simulated"
+      }
+    },
+    {
+      "id": "E02",
+      "goods": "调味品常规件",
+      "count": 5,
+      "customerId": "E-KH01",
+      "netG": 5850000,
+      "grossG": 6000000,
+      "volumeL": 9000,
+      "readyAt": "2026-10-10T09:00:00+08:00",
+      "deadlineAt": "2026-11-20T09:00:00+03:00",
+      "origin": "QINGDAO",
+      "destination": "MODJO",
+      "allowMix": true,
+      "compatibility": "food-sealed",
+      "source": "simulated",
+      "sourceNote": "增强任务新增模拟托盘化货物",
+      "evidenceId": "E-M01",
+      "packaging": {
+        "lengthMm": 1200,
+        "widthMm": 1000,
+        "heightMm": 1500,
+        "unitGrossG": 1200000,
+        "maxLayers": 1,
+        "topLoadG": 0,
+        "profile": "pallet1200x1000",
+        "evidenceId": "E-M02",
+        "source": "simulated"
+      }
+    },
+    {
+      "id": "E03",
+      "goods": "常温食品补货",
+      "count": 4,
+      "customerId": "E-KH01",
+      "netG": 6280000,
+      "grossG": 6400000,
+      "volumeL": 7200,
+      "readyAt": "2026-10-13T09:00:00+08:00",
+      "deadlineAt": "2026-11-30T09:00:00+03:00",
+      "origin": "QINGDAO",
+      "destination": "MODJO",
+      "allowMix": true,
+      "compatibility": "food-sealed",
+      "source": "simulated",
+      "sourceNote": "增强任务新增模拟托盘化货物",
+      "evidenceId": "E-M01",
+      "packaging": {
+        "lengthMm": 1200,
+        "widthMm": 1000,
+        "heightMm": 1500,
+        "unitGrossG": 1600000,
+        "maxLayers": 1,
+        "topLoadG": 0,
+        "profile": "pallet1200x1000",
+        "evidenceId": "E-M02",
+        "source": "simulated"
+      }
+    },
+    {
+      "id": "E04",
+      "goods": "密封包装耗材",
+      "count": 3,
+      "customerId": "E-KH01",
+      "netG": 4110000,
+      "grossG": 4200000,
+      "volumeL": 5400,
+      "readyAt": "2026-10-10T09:00:00+08:00",
+      "deadlineAt": "2026-11-30T09:00:00+03:00",
+      "origin": "QINGDAO",
+      "destination": "MODJO",
+      "allowMix": true,
+      "compatibility": "food-sealed",
+      "source": "simulated",
+      "sourceNote": "增强任务新增模拟托盘化货物",
+      "evidenceId": "E-M01",
+      "packaging": {
+        "lengthMm": 1200,
+        "widthMm": 1000,
+        "heightMm": 1500,
+        "unitGrossG": 1400000,
+        "maxLayers": 1,
+        "topLoadG": 0,
+        "profile": "pallet1200x1000",
+        "evidenceId": "E-M02",
+        "source": "simulated"
+      }
+    },
+    {
+      "id": "E05",
+      "goods": "工业配件",
+      "count": 4,
+      "customerId": "E-KH01",
+      "netG": 4680000,
+      "grossG": 4800000,
+      "volumeL": 7200,
+      "readyAt": "2026-10-13T09:00:00+08:00",
+      "deadlineAt": "2026-12-05T09:00:00+03:00",
+      "origin": "QINGDAO",
+      "destination": "MODJO",
+      "allowMix": true,
+      "compatibility": "equipment",
+      "source": "simulated",
+      "sourceNote": "增强任务新增模拟托盘化货物",
+      "evidenceId": "E-M01",
+      "packaging": {
+        "lengthMm": 1200,
+        "widthMm": 1000,
+        "heightMm": 1500,
+        "unitGrossG": 1200000,
+        "maxLayers": 1,
+        "topLoadG": 0,
+        "profile": "pallet1200x1000",
+        "evidenceId": "E-M02",
+        "source": "simulated"
+      }
+    },
+    {
+      "id": "E06",
+      "goods": "检修备件",
+      "count": 3,
+      "customerId": "E-KH01",
+      "netG": 2910000,
+      "grossG": 3000000,
+      "volumeL": 5400,
+      "readyAt": "2026-10-14T09:00:00+08:00",
+      "deadlineAt": "2026-12-05T09:00:00+03:00",
+      "origin": "QINGDAO",
+      "destination": "MODJO",
+      "allowMix": true,
+      "compatibility": "equipment",
+      "source": "simulated",
+      "sourceNote": "增强任务新增模拟托盘化货物",
+      "evidenceId": "E-M01",
+      "packaging": {
+        "lengthMm": 1200,
+        "widthMm": 1000,
+        "heightMm": 1500,
+        "unitGrossG": 1000000,
+        "maxLayers": 1,
+        "topLoadG": 0,
+        "profile": "pallet1200x1000",
+        "evidenceId": "E-M02",
+        "source": "simulated"
+      }
+    },
+    {
+      "id": "E07",
+      "goods": "食用原料",
+      "count": 6,
+      "customerId": "E-KH01",
+      "netG": 7020000,
+      "grossG": 7200000,
+      "volumeL": 10800,
+      "readyAt": "2026-10-18T09:00:00+08:00",
+      "deadlineAt": "2026-12-08T09:00:00+03:00",
+      "origin": "QINGDAO",
+      "destination": "MODJO",
+      "allowMix": false,
+      "compatibility": "food-sealed",
+      "source": "simulated",
+      "sourceNote": "增强任务新增模拟托盘化货物",
+      "evidenceId": "E-M01",
+      "packaging": {
+        "lengthMm": 1200,
+        "widthMm": 1000,
+        "heightMm": 1500,
+        "unitGrossG": 1200000,
+        "maxLayers": 1,
+        "topLoadG": 0,
+        "profile": "pallet1200x1000",
+        "evidenceId": "E-M02",
+        "source": "simulated"
+      }
+    },
+    {
+      "id": "E08",
+      "goods": "食品包装配套",
+      "count": 4,
+      "customerId": "E-KH01",
+      "netG": 3880000,
+      "grossG": 4000000,
+      "volumeL": 7200,
+      "readyAt": "2026-10-18T09:00:00+08:00",
+      "deadlineAt": "2026-12-08T09:00:00+03:00",
+      "origin": "QINGDAO",
+      "destination": "MODJO",
+      "allowMix": true,
+      "compatibility": "food-sealed",
+      "source": "simulated",
+      "sourceNote": "增强任务新增模拟托盘化货物",
+      "evidenceId": "E-M01",
+      "packaging": {
+        "lengthMm": 1200,
+        "widthMm": 1000,
+        "heightMm": 1500,
+        "unitGrossG": 1000000,
+        "maxLayers": 1,
+        "topLoadG": 0,
+        "profile": "pallet1200x1000",
+        "evidenceId": "E-M02",
+        "source": "simulated"
+      }
+    }
+  ],
+  "containers": [
+    {
+      "id": "20GP",
+      "payloadG": 28200000,
+      "volumeL": 33200,
+      "tareG": 2100000,
+      "maxGrossG": 30300000,
+      "lengthMm": 5900,
+      "widthMm": 2350,
+      "heightMm": 2200,
+      "dimensionsSource": "ISO 20GP 集装箱实拍门重 2,100kg 与箱内标定尺寸",
+      "source": "simulated"
+    },
+    {
+      "id": "40GP",
+      "payloadG": 26800000,
+      "volumeL": 67700,
+      "tareG": 3680000,
+      "maxGrossG": 30480000,
+      "lengthMm": 12000,
+      "widthMm": 2350,
+      "heightMm": 2350,
+      "dimensionsSource": "M02给定训练尺寸",
+      "source": "simulated"
+    }
+  ],
+  "services": [
+    {
+      "id": "S1",
+      "name": "普通海运",
+      "origin": "QINGDAO",
+      "destination": "MODJO",
+      "active": true,
+      "cutoffAt": "2026-10-16T18:00:00+08:00",
+      "departureAt": "2026-10-19T18:00:00+08:00",
+      "arrivalAt": "2026-11-23T18:00:00+08:00",
+      "releaseAt": "2026-11-26T09:00:00+03:00",
+      "deliveryAt": "2026-11-30T09:00:00+03:00",
+      "prices": {
+        "20GP": 650000,
+        "40GP": 1000000
+      },
+      "capacity": {
+        "20GP": 2,
+        "40GP": 1
+      },
+      "source": "simulated",
+      "evidenceId": "M03",
+      "breakdown": {
+        "40GP": [
+          {
+            "code": "ocean",
+            "name": "海运",
+            "cents": 450000
+          },
+          {
+            "code": "clearance",
+            "name": "清关服务",
+            "cents": 90000
+          },
+          {
+            "code": "surcharge",
+            "name": "附加费",
+            "cents": 140000
+          },
+          {
+            "code": "inland",
+            "name": "内陆服务",
+            "cents": 300000
+          },
+          {
+            "code": "origin",
+            "name": "中国端文件与操作",
+            "cents": 20000
+          }
+        ]
+      }
+    },
+    {
+      "id": "S2",
+      "name": "优先服务",
+      "origin": "QINGDAO",
+      "destination": "MODJO",
+      "active": true,
+      "cutoffAt": "2026-10-12T18:00:00+08:00",
+      "departureAt": "2026-10-15T18:00:00+08:00",
+      "arrivalAt": "2026-11-09T18:00:00+08:00",
+      "releaseAt": "2026-11-11T09:00:00+03:00",
+      "deliveryAt": "2026-11-13T09:00:00+03:00",
+      "prices": {
+        "20GP": 700000,
+        "40GP": 1080000
+      },
+      "capacity": {
+        "20GP": 1,
+        "40GP": 1
+      },
+      "source": "simulated",
+      "evidenceId": "M03",
+      "breakdown": {
+        "20GP": [
+          {
+            "code": "ocean",
+            "name": "海运",
+            "cents": 260000
+          },
+          {
+            "code": "clearance",
+            "name": "清关服务",
+            "cents": 63100
+          },
+          {
+            "code": "surcharge",
+            "name": "附加费",
+            "cents": 100000
+          },
+          {
+            "code": "inland",
+            "name": "内陆服务",
+            "cents": 250000
+          },
+          {
+            "code": "origin",
+            "name": "中国端文件与操作",
+            "cents": 26900
+          }
+        ],
+        "40GP": []
+      }
+    },
+    {
+      "id": "S3",
+      "name": "短海程服务",
+      "origin": "QINGDAO",
+      "destination": "MODJO",
+      "active": true,
+      "cutoffAt": "2026-10-21T18:00:00+08:00",
+      "departureAt": "2026-10-24T18:00:00+08:00",
+      "arrivalAt": "2026-11-09T18:00:00+08:00",
+      "releaseAt": "2026-11-12T09:00:00+03:00",
+      "deliveryAt": "2026-11-16T09:00:00+03:00",
+      "prices": {
+        "20GP": 720000,
+        "40GP": 1050000
+      },
+      "capacity": {
+        "20GP": 2,
+        "40GP": 1
+      },
+      "source": "simulated",
+      "evidenceId": "M03",
+      "breakdown": {
+        "20GP": [
+          { "code": "transport", "name": "其他全程采购", "cents": 690000 },
+          { "code": "agency", "name": "代理结算服务", "cents": 30000 }
+        ]
+      }
+    },
+    {
+      "id": "S4",
+      "name": "后程经济服务",
+      "origin": "QINGDAO",
+      "destination": "MODJO",
+      "active": true,
+      "cutoffAt": "2026-10-23T18:00:00+08:00",
+      "departureAt": "2026-10-26T18:00:00+08:00",
+      "arrivalAt": "2026-11-26T18:00:00+08:00",
+      "releaseAt": "2026-11-29T09:00:00+03:00",
+      "deliveryAt": "2026-12-02T09:00:00+03:00",
+      "prices": {
+        "20GP": 580000,
+        "40GP": 940000
+      },
+      "capacity": {
+        "20GP": 2,
+        "40GP": 1
+      },
+      "source": "simulated",
+      "evidenceId": "E-M03",
+      "breakdown": {}
+    },
+    {
+      "id": "S5",
+      "name": "备用优先服务",
+      "origin": "QINGDAO",
+      "destination": "MODJO",
+      "active": true,
+      "cutoffAt": "2026-10-13T18:00:00+08:00",
+      "departureAt": "2026-10-16T18:00:00+08:00",
+      "arrivalAt": "2026-11-10T18:00:00+08:00",
+      "releaseAt": "2026-11-12T09:00:00+03:00",
+      "deliveryAt": "2026-11-14T06:00:00+03:00",
+      "prices": {
+        "20GP": 900000,
+        "40GP": 1220000
+      },
+      "capacity": {
+        "20GP": 1,
+        "40GP": 1
+      },
+      "source": "simulated",
+      "evidenceId": "E-M03",
+      "breakdown": {}
+    }
+  ],
+  "layouts": [],
+  "materials": {
+    "samples": [],
+    "pod": [],
+    "returns": [],
+    "returnTerms": [
+      { "serviceId": "S1", "freeHours": 120, "dailyFees": { "20GP": 12000, "40GP": 18000 }, "evidenceId": "E-M10-S1", "source": "simulated" },
+      { "serviceId": "S2", "freeHours": 120, "dailyFees": { "20GP": 15000, "40GP": 20000 }, "evidenceId": "E-M10-S2", "source": "simulated" },
+      { "serviceId": "S3", "freeHours": 120, "dailyFees": { "20GP": 12000, "40GP": 18000 }, "evidenceId": "E-M10-S3", "source": "simulated" },
+      { "serviceId": "S4", "freeHours": 120, "dailyFees": { "20GP": 10000, "40GP": 16000 }, "evidenceId": "E-M10-S4", "source": "simulated" },
+      { "serviceId": "S5", "freeHours": 120, "dailyFees": { "20GP": 18000, "40GP": 24000 }, "evidenceId": "E-M10-S5", "source": "simulated" }
+    ],
+    "receiptPolicy": { "evidenceId": "E-M13", "deliveryDelayHours": 0, "returnDelayHours": 24, "source": "simulated" },
+    "exceptionPolicy": { "evidenceId": "E-M14", "maximumDelayHours": 2, "compensationCents": 10000, "feePayer": "物流服务方", "source": "simulated" },
+    "settlementPolicy": {
+      "serviceId": "S3",
+      "containerType": "20GP",
+      "duplicateChargeCode": "agency",
+      "lateReturnHours": 12,
+      "evidenceId": "YL-SETTLEMENT-S3-20GP",
+      "source": "simulated"
+    },
+    "batchCloseAt": "2026-12-10T13:00:00+03:00"
+  },
+  "competition": {
+    "events": [
+      { "id": "E-EVT-01", "title": "S2小柜箱位取消通知", "role": "B", "phase": "approved", "event": { "type": "capacity_change", "serviceId": "S2", "containerType": "20GP", "value": 0 }, "source": "simulated" },
+      { "id": "E-EVT-02", "title": "S2大柜报价调整通知", "role": "B", "phase": "approved", "after": "E-EVT-01", "event": { "type": "price_change", "serviceId": "S2", "containerType": "40GP", "value": 1350000 }, "source": "simulated" }
+    ],
+    "authorizations": [
+      { "id": "E-M01-R2", "title": "客户追加服务价与上级授权回函", "after": "E-EVT-02", "commercial": { "salesCents": 3650000, "minimumContributionCents": 500000, "additionalAuthorityCents": 200000, "evidenceId": "E-M01-R2", "source": "simulated" }, "source": "simulated" }
+    ]
+  },
+  "inlandTemplate": null
+}

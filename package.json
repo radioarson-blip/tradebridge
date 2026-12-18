@@ -1,0 +1,42 @@
+{
+  "name": "tradebridge",
+  "version": "1.0.0",
+  "description": "Offline-first multi-role cross-border logistics & container consolidation workbench with exact 0/1 MILP optimization, audit-gated workflows, Code 128 barcode verification, and local Ollama structured document extraction.",
+  "license": "MIT",
+  "homepage": "https://radioarson-blip.github.io/tradebridge/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/radioarson-blip/tradebridge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/radioarson-blip/tradebridge/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "logistics",
+    "supply-chain",
+    "container-consolidation",
+    "milp",
+    "operations-research",
+    "cross-border",
+    "ollama",
+    "offline-first",
+    "control-tower",
+    "state-machine"
+  ],
+  "scripts": {
+    "start": "node dist/server.mjs",
+    "start:lan": "node dist/server.mjs --lan",
+    "build": "node scripts/build.mjs",
+    "build:pages": "node scripts/build.mjs --pages",
+    "test": "node --test tests/*.test.mjs",
+    "test:api": "node tests/four-host-api.mjs"
+  },
+  "dependencies": {
+    "esbuild": "0.25.11",
+    "javascript-lp-solver": "0.4.24"
+  }
+}
